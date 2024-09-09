@@ -1,1 +1,2 @@
-Welcome to the EEC_Bot wiki!
+# Welcome to the Emperor's Endless Crusade Bot wiki!
+This is where you can find all the information on the Emperor's Endless Crusade Bot (EEC_Bot) and any extra information, such as the Terms of Service.
